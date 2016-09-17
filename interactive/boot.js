@@ -1,7 +1,7 @@
 Phosphor.bindPointer();
-window.Shader8.mount(document.getElementById('layer'));
+window.Shader8.mount(document.querySelector('#visualization .layer'));
 
-const coords = document.getElementById('parameters');
+const coords = document.querySelector('#visualization .parameters');
 let lastC = 0;
 function loop(now) {
   if (now - lastC > 33) {
